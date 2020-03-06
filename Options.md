@@ -1,4 +1,4 @@
-### ets of characters for password creation:
+### Sets of characters for password creation:
 
 upper case
 lower case
@@ -7,9 +7,5 @@ special characters
 
 ### User has these choises:
 
-- choose password length - minimum 6
-- upper case only
-- lower case only
-- upper and lower case mix
-
-
+* Choose password length (minimum of 6 - yes or no minimum?)
+* Choose the sets of characters to be used - from one to all four
